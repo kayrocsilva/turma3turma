@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Permite que usuários autenticados leiam e escrevam apenas em seus próprios documentos
+    match /images/{userId}/{document} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Permite que usuários leiam/escrevam em sua própria coleção de imagens
+    match /users/{userId}/images/{document} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}
