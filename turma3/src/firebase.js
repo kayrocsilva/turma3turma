@@ -10,13 +10,13 @@ import { getStorage } from 'firebase/storage'; // Importe o storage
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyBrfg-c5bkatjW5VlK4xdtkjv9I2d8yXfE",
-  authDomain: "test-d14ae.firebaseapp.com",
-  projectId: "test-d14ae",
-  storageBucket: "test-d14ae.firebasestorage.app",
-  messagingSenderId: "621164573414",
-  appId: "1:621164573414:web:b8d2b97caa131d206dc127",
-  measurementId: "G-RYDS2DDQ5Z"
+  apiKey: "AIzaSyCr1z5BgziR1tQJnAfF95z1LdBu2fwHG_M",
+  authDomain: "testefatec-dab79.firebaseapp.com",
+  projectId: "testefatec-dab79",
+  storageBucket: "testefatec-dab79.firebasestorage.app",
+  messagingSenderId: "665143511286",
+  appId: "1:665143511286:web:6fd4818c7fc4eb433e44d7",
+  measurementId: "G-SL6QMPRHK5"
 };
 
 // Initialize Firebase
